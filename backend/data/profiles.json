@@ -1,0 +1,493 @@
+[
+  {
+    "id": 1,
+    "name": "Riya",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1731780240017-e9f8adb188f1?w=400&h=400&fit=crop",
+    "bio": "Love traveling and coffee. Looking for someone to share adventures with."
+  },
+  {
+    "id": 2,
+    "name": "Priya",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1635505877208-b5c44719fd75?w=400&h=400&fit=crop",
+    "bio": "Fitness enthusiast and foodie. Let's explore the city together!"
+  },
+  {
+    "id": 3,
+    "name": "Ananya",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1620025540955-1e63981c9de0?w=400&h=400&fit=crop",
+    "bio": "Bookworm and movie buff. Always up for deep conversations."
+  },
+  {
+    "id": 4,
+    "name": "Sneha",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1710972197951-3aade7376076?w=400&h=400&fit=crop",
+    "bio": "Art lover and weekend explorer. Life is better with good company."
+  },
+  {
+    "id": 5,
+    "name": "Kavya",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1606844079914-fb99f7c8e0ff?w=400&h=400&fit=crop",
+    "bio": "Music and dance keep me going. Let's create beautiful memories!"
+  },
+  {
+    "id": 6,
+    "name": "Aisha",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1640940000789-354ec7abea7e?w=400&h=400&fit=crop",
+    "bio": "Fashion, films, and frappés. Let's vibe over sunsets and music."
+  },
+  {
+    "id": 7,
+    "name": "Sara",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&h=400&fit=crop",
+    "bio": "Brunch lover, beach chaser, and board game champ."
+  },
+  {
+    "id": 8,
+    "name": "Nisha",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1591723665512-f1f6bc7dbab6?w=400&h=400&fit=crop",
+    "bio": "Reader by day, chef by night. Seeking good laughs and great coffee."
+  },
+  {
+    "id": 9,
+    "name": "Dia",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1684794933710-25ac89caccd9?w=400&h=400&fit=crop",
+    "bio": "Marketing pro, meme curator, and plant mom."
+  },
+  {
+    "id": 10,
+    "name": "Meera",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1624032078479-2e4b6109f7f9?w=400&h=400&fit=crop",
+    "bio": "Dance floors, long drives, and late-night talks."
+  },
+  {
+    "id": 11,
+    "name": "Ishita",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1646375053164-2053f8115cbd?w=400&h=400&fit=crop",
+    "bio": "Designer with a soft spot for dogs and desserts."
+  },
+  {
+    "id": 12,
+    "name": "Tanvi",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1605973149798-b8096a8565f7?w=400&h=400&fit=crop",
+    "bio": "Small-town girl with big-city dreams."
+  },
+  {
+    "id": 13,
+    "name": "Maya",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1649044769229-ab5e6da5d8c9?w=400&h=400&fit=crop",
+    "bio": "Loves poetry slams and indie music."
+  },
+  {
+    "id": 14,
+    "name": "Aarohi",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1733937109133-574403d74db4?w=400&h=400&fit=crop",
+    "bio": "Caffeine-dependent life form, exploring new cafés weekly."
+  },
+  {
+    "id": 15,
+    "name": "Zara",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1742038107108-3bdda21485d2?w=400&h=400&fit=crop",
+    "bio": "Gym, gin, and genuine connections."
+  },
+  {
+    "id": 16,
+    "name": "Kiara",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1747264464294-657fa7b1e1b1?w=400&h=400&fit=crop",
+    "bio": "UI/UX nerd who can’t stop rearranging her room."
+  },
+  {
+    "id": 17,
+    "name": "Sana",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1618560550792-7f042c3f5611?w=400&h=400&fit=crop",
+    "bio": "Weekend trekker and chai aficionado."
+  },
+  {
+    "id": 18,
+    "name": "Mahira",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1680506740495-110feb7869ea?w=400&h=400&fit=crop",
+    "bio": "Bringing good vibes and better playlists."
+  },
+  {
+    "id": 19,
+    "name": "Anika",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1586467931323-806cf2251427?w=400&h=400&fit=crop",
+    "bio": "Sunset chaser and sushi lover."
+  },
+  {
+    "id": 20,
+    "name": "Jia",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1605973149643-5d9e1cf4a139?w=400&h=400&fit=crop",
+    "bio": "Always laughing, always learning."
+  },
+  {
+    "id": 21,
+    "name": "Aditi",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1710972197907-55bb099367fa?w=400&h=400&fit=crop",
+    "bio": "Engineer by day, baker by night."
+  },
+  {
+    "id": 22,
+    "name": "Ira",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    "bio": "Minimalist who loves maximal travel."
+  },
+  {
+    "id": 23,
+    "name": "Avni",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    "bio": "Street food expert and sunset photographer."
+  },
+  {
+    "id": 24,
+    "name": "Mansi",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+    "bio": "Book clubs and beach walks are my jam."
+  },
+  {
+    "id": 25,
+    "name": "Pooja",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop",
+    "bio": "Can make the best pasta you’ve ever had."
+  },
+  {
+    "id": 26,
+    "name": "Simran",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    "bio": "Dancer, dreamer, doer."
+  },
+  {
+    "id": 27,
+    "name": "Tanya",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    "bio": "Sarcasm fluent, kindness constant."
+  },
+  {
+    "id": 28,
+    "name": "Shruti",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+    "bio": "Part-time traveler, full-time foodie."
+  },
+  {
+    "id": 29,
+    "name": "Navya",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop",
+    "bio": "Finding beauty in little things."
+  },
+  {
+    "id": 30,
+    "name": "Kriti",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    "bio": "Coffee first, questions later."
+  },
+  {
+    "id": 31,
+    "name": "Ishani",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    "bio": "A little bit of spice and a lot of smiles."
+  },
+  {
+    "id": 32,
+    "name": "Myra",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+    "bio": "Plant caretaker and playlist maker."
+  },
+  {
+    "id": 33,
+    "name": "Urvi",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop",
+    "bio": "Curious mind, kind heart."
+  },
+  {
+    "id": 34,
+    "name": "Trisha",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    "bio": "Live, laugh, lasagna."
+  },
+  {
+    "id": 35,
+    "name": "Sanya",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    "bio": "Cosy nights > Crazy nights."
+  },
+  {
+    "id": 36,
+    "name": "Gauri",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+    "bio": "Mountains on weekends, spreadsheets on weekdays."
+  },
+  {
+    "id": 37,
+    "name": "Noor",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop",
+    "bio": "Sunshine mixed with a little hurricane."
+  },
+  {
+    "id": 38,
+    "name": "Aamna",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    "bio": "Street-stall chai > fancy lattes."
+  },
+  {
+    "id": 39,
+    "name": "Esha",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    "bio": "Dog cuddles and movie marathons."
+  },
+  {
+    "id": 40,
+    "name": "Maahi",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+    "bio": "Will steal your hoodie and your heart."
+  },
+  {
+    "id": 41,
+    "name": "Ritika",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop",
+    "bio": "City lights and rooftop nights."
+  },
+  {
+    "id": 42,
+    "name": "Anvi",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    "bio": "Looking for someone to match my energy."
+  },
+  {
+    "id": 43,
+    "name": "Yashvi",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    "bio": "Crafting, cooking, and chaotic good."
+  },
+  {
+    "id": 44,
+    "name": "Alia",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+    "bio": "Foody with a camera. Let's eat first, pose later."
+  },
+  {
+    "id": 45,
+    "name": "Sakshi",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop",
+    "bio": "Talks fast, laughs loud, loves hard."
+  },
+  {
+    "id": 46,
+    "name": "Amaya",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    "bio": "Always down for a spontaneous plan."
+  },
+  {
+    "id": 47,
+    "name": "Karishma",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    "bio": "If we match, I'll pick the brunch spot."
+  },
+  {
+    "id": 48,
+    "name": "Jhanvi",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+    "bio": "Golden retriever energy in human form."
+  },
+  {
+    "id": 49,
+    "name": "Niharika",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop",
+    "bio": "90s music and midnight drives."
+  },
+  {
+    "id": 50,
+    "name": "Roshni",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    "bio": "Loves libraries and long conversations."
+  },
+  {
+    "id": 51,
+    "name": "Ayaan",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop",
+    "bio": "Cinema addict, coffee loyalist."
+  },
+  {
+    "id": 52,
+    "name": "Kabir",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&h=400&fit=crop",
+    "bio": "Cycling, coding, and cappuccinos."
+  },
+  {
+    "id": 53,
+    "name": "Vivaan",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+    "bio": "Gym bro with a gentle soul."
+  },
+  {
+    "id": 54,
+    "name": "Arnav",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop",
+    "bio": "Street style and street food."
+  },
+  {
+    "id": 55,
+    "name": "Reyansh",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&h=400&fit=crop",
+    "bio": "Cricket, console, coffee – in that order."
+  },
+  {
+    "id": 56,
+    "name": "Aarav",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+    "bio": "Startup guy who loves stargazing."
+  },
+  {
+    "id": 57,
+    "name": "Advait",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop",
+    "bio": "Podcast junkie and pizza purist."
+  },
+  {
+    "id": 58,
+    "name": "Dev",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&h=400&fit=crop",
+    "bio": "Calisthenics and calm vibes."
+  },
+  {
+    "id": 59,
+    "name": "Rudra",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+    "bio": "Music producer. Let's make a duet."
+  },
+  {
+    "id": 60,
+    "name": "Neil",
+    "gender": "Male",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop",
+    "bio": "Books, bikes, and bad puns."
+  },
+  {
+    "id": 61,
+    "name": "Shreya",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    "bio": "Sundresses and Spotify playlists."
+  },
+  {
+    "id": 62,
+    "name": "Aashi",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+    "bio": "Ice-cream dates > dinner dates."
+  },
+  {
+    "id": 63,
+    "name": "Hiba",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop",
+    "bio": "Can talk for hours about films."
+  },
+  {
+    "id": 64,
+    "name": "Nida",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    "bio": "Soft spot for street art and soft-serve."
+  },
+  {
+    "id": 65,
+    "name": "Rhea",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    "bio": "Looking for a partner in grime (gym)."
+  },
+  {
+    "id": 66,
+    "name": "Aaradhya",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+    "bio": "Tea talks and terrace views."
+  },
+  {
+    "id": 67,
+    "name": "Suhani",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop",
+    "bio": "Spreadsheets by day, Spotify by night."
+  },
+  {
+    "id": 68,
+    "name": "Ishika",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    "bio": "Chai connoisseur and closet poet."
+  },
+  {
+    "id": 69,
+    "name": "Anushka",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    "bio": "Love languages: quality time and quality memes."
+  },
+  {
+    "id": 70,
+    "name": "Pari",
+    "gender": "Female",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+    "bio": "Will match your energy and your step count."
+  }
+]
+

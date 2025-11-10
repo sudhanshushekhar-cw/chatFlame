@@ -1,0 +1,33 @@
+═══════════════════════════════════════════════════════════════
+  OpenRouter Configuration - Copy to your .env file
+═══════════════════════════════════════════════════════════════
+
+# OpenRouter API Configuration
+OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
+OPENROUTER_API_KEY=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
+OPENROUTER_MODEL=openai/gpt-3.5-turbo
+
+# Optional (has default values in code)
+OPENROUTER_REFERER=http://localhost:5000
+OPENROUTER_TITLE=Dating App
+
+═══════════════════════════════════════════════════════════════
+  Complete .env file should look like:
+═══════════════════════════════════════════════════════════════
+
+MONGO_URI=mongodb://localhost:27017/dating-app
+JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
+RAZORPAY_KEY_ID=your-razorpay-key-id
+RAZORPAY_KEY_SECRET=your-razorpay-key-secret
+
+# OpenRouter API
+OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
+OPENROUTER_API_KEY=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
+OPENROUTER_MODEL=openai/gpt-3.5-turbo
+OPENROUTER_REFERER=http://localhost:5000
+OPENROUTER_TITLE=Dating App
+
+PORT=5000
+
+═══════════════════════════════════════════════════════════════
+

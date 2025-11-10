@@ -1,0 +1,102 @@
+Dating App/
+│
+├── backend/
+│   ├── data/
+│   │   └── profiles.json              # 10 static profiles (5 male, 5 female)
+│   ├── middleware/
+│   │   └── auth.js                    # JWT authentication & payment middleware
+│   ├── models/
+│   │   └── User.js                    # MongoDB user schema with bcrypt
+│   ├── routes/
+│   │   ├── auth.js                    # POST /register, POST /login
+│   │   ├── payment.js                 # POST /create-order, POST /verify
+│   │   ├── chat.js                    # POST /ai (OpenAI integration)
+│   │   └── profiles.js                # GET /profiles (filtered by gender)
+│   ├── server.js                      # Express server entry point
+│   ├── package.json                   # Backend dependencies
+│   ├── env.example                    # Environment variables template
+│   └── .gitignore
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Signup.jsx             # Registration form
+│   │   │   ├── Login.jsx              # Login form
+│   │   │   ├── Payment.jsx            # Razorpay payment page
+│   │   │   ├── Dashboard.jsx          # Profile list view
+│   │   │   ├── ProfileCard.jsx         # Individual profile card
+│   │   │   └── ChatWindow.jsx         # AI chat interface with typing indicator
+│   │   ├── utils/
+│   │   │   └── auth.js                # API helpers & token management
+│   │   ├── App.jsx                    # Main router & auth state
+│   │   ├── main.jsx                   # React entry point
+│   │   └── index.css                  # Tailwind CSS imports
+│   ├── index.html                     # HTML template
+│   ├── package.json                   # Frontend dependencies
+│   ├── vite.config.js                 # Vite configuration with proxy
+│   ├── tailwind.config.js             # Tailwind CSS config
+│   ├── postcss.config.js              # PostCSS config
+│   └── .gitignore
+│
+├── Documentation/
+│   ├── README.md                      # Complete project documentation
+│   ├── ARCHITECTURE.md                # System design & data flow
+│   ├── DEPLOYMENT.md                  # Deployment guide (Heroku, Vercel, etc.)
+│   ├── CODE_SNIPPETS.md               # Key code examples
+│   ├── QUICK_START.md                 # 5-minute setup guide
+│   ├── PROJECT_SUMMARY.md             # Project overview
+│   └── PROJECT_TREE.txt               # This file
+│
+└── .gitignore                         # Root gitignore
+
+═══════════════════════════════════════════════════════════════
+
+API Endpoints Summary:
+═══════════════════════════════════════════════════════════════
+
+Authentication:
+  POST /api/auth/register              Register new user
+  POST /api/auth/login                  Login user
+
+Payment:
+  POST /api/payment/create-order        Create Razorpay order
+  POST /api/payment/verify             Verify payment signature
+  GET  /api/payment/status             Check payment status
+
+Profiles:
+  GET  /api/profiles                    Get filtered profiles (requires auth + payment)
+
+Chat:
+  POST /api/chat/ai                     Get AI response (requires auth + payment)
+
+Health:
+  GET  /api/health                      Server health check
+
+═══════════════════════════════════════════════════════════════
+
+Frontend Routes:
+═══════════════════════════════════════════════════════════════
+
+/                    → Redirects to /login or /dashboard
+/signup              → Registration page
+/login               → Login page
+/payment             → Payment page (₹10)
+/dashboard           → Profile list (requires payment)
+/chat/:profileId     → Chat window (requires payment)
+
+═══════════════════════════════════════════════════════════════
+
+Key Features:
+═══════════════════════════════════════════════════════════════
+
+✅ User authentication (JWT + bcrypt)
+✅ Payment integration (Razorpay)
+✅ Gender-based profile filtering
+✅ AI-powered chat (OpenAI GPT-3.5)
+✅ Real-time typing indicator
+✅ No chat storage (temporary messages)
+✅ Responsive UI (Tailwind CSS)
+✅ Production-ready error handling
+
+═══════════════════════════════════════════════════════════════
+
